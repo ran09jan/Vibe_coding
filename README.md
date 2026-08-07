@@ -54,7 +54,7 @@ npm install
 
 Example:
 ```javascript
-const API_KEY = 'abcd1234efgh5678ijkl9012mnop3456';
+const API_KEY = 'abcdefghijklm0123456789';
 ```
 
 ### 4. Start the Development Server
