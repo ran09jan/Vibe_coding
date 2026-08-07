@@ -9,7 +9,7 @@ import WeatherInsights from './components/WeatherInsights';
 import QuickFacts from './components/QuickFacts';
 
 // WeatherAPI configuration - moved outside component
-const API_KEY = '15e273246d0a465790c61136253007';
+const API_KEY = 'ADD_YOUR_API_KEY';
 const API_URL = 'https://api.weatherapi.com/v1/current.json';
 
 // Array of Gen Z-style descriptions that change on every search
